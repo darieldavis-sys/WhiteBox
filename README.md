@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35757595/README.md)
-# WhiteBox# White Box
+# White Box
 
 A values-guided AI ethics learning platform for 10th graders.
 
