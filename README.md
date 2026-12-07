@@ -2,7 +2,7 @@
 
 A values-guided AI ethics learning platform for 10th graders.
 
-**Try it online:** https://hadeeel6.github.io/white-box/
+**Try it online:** https://darieldavis-sys.github.io/white-box/
 
 Students choose their values, then play through three missions. Each mission has:
 
